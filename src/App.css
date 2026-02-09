@@ -1,0 +1,694 @@
+#root {
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  text-align: initial;
+}
+
+/* Services section */
+.services-section {
+  width: 100%;
+  padding: 4rem 2rem;
+  box-sizing: border-box;
+  background: #0d1724;
+  background: radial-gradient(
+    circle,
+    rgba(13, 23, 36, 1) 0%,
+    rgba(25, 46, 69, 1) 100%
+  );
+  /* keep RTL but center the header content */
+  direction: rtl;
+}
+
+/* Header wrapper to center the title horizontally and vertically */
+.services-header {
+  width: 100%;
+  display: flex;
+  align-items: center; /* vertical centering */
+  justify-content: center; /* horizontal centering */
+  padding: 0.5rem 1rem 1.5rem; /* provides vertical space without changing font */
+  box-sizing: border-box;
+}
+
+.services-title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #ffffff;
+  margin: 0 0 1rem 0; /* keep bottom spacing to the list */
+  padding: 0 1rem;
+  text-align: center; /* ensure centered on all widths */
+  width: 100%;
+  max-width: 1200px;
+}
+
+.services-list {
+  list-style: none;
+  margin: 0 auto;
+  padding: 0;
+  max-width: 1200px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+.services-card {
+  flex: 0 0 200px;
+  aspect-ratio: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  background: rgba(0, 0, 0, 0.25);
+  backdrop-filter: blur(2px);
+  border-radius: 12px;
+  padding: 1.5rem;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  transition: transform 0.2s, background 0.2s, border-color 0.2s, box-shadow 0.2s;
+}
+
+.services-card:hover {
+  transform: translateY(-4px);
+  background: rgba(0, 0, 0, 0.35);
+  border-color: rgba(255, 255, 255, 0.14);
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.3), 0 0 24px rgba(255, 255, 255, 0.06);
+}
+
+.services-card-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: rgba(255, 255, 255, 0.9);
+  flex-shrink: 0;
+}
+
+.services-card-icon-img {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+  display: block;
+}
+
+.services-card:hover .services-card-icon {
+  color: #fff;
+}
+
+.services-card-text {
+  font-size: 1.05rem;
+  color: #d1d5db;
+  line-height: 1.45;
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .services-section {
+    padding: 3rem 1.5rem;
+  }
+  .services-title {
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+  }
+  .services-list {
+    gap: 1rem;
+  }
+  .services-card {
+    flex: 0 0 160px;
+  }
+  .services-card-text {
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .services-card {
+    flex: 0 0 200px;
+    aspect-ratio: auto;
+    min-height: 160px;
+  }
+}
+
+/* Why section */
+.why-section {
+  width: 100%;
+  min-height: 80vh;
+  padding: 4rem 2rem;
+  box-sizing: border-box;
+  background: #0d1724;
+  background: radial-gradient(
+    circle,
+    rgba(13, 23, 36, 1) 0%,
+    rgba(25, 46, 69, 1) 100%
+  );
+  text-align: center;
+  direction: rtl;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.why-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  align-items: center;
+  width: 100%;
+}
+
+.why-col {
+  min-width: 0;
+}
+
+.why-col-image {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.why-image {
+  width: 100%;
+  height: auto;
+  max-width: 400px;
+  display: block;
+  object-fit: contain;
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.why-col-square {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.why-square {
+  width: 100%;
+  max-width: 420px;
+  aspect-ratio: 1;
+  padding: 2rem;
+  box-sizing: border-box;
+  background: rgba(0, 0, 0, 0.25);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border-radius: 16px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.why-title {
+  font-size: 1.75rem;
+  font-weight: bold;
+  color: #ffffff;
+  margin: 0 0 0.5rem 0;
+  text-align: center;
+}
+
+.why-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+  flex: 1;
+  gap: 0.5rem;
+  min-height: 0;
+}
+
+.why-item {
+  font-size: 1rem;
+  color: rgba(255, 255, 255, 0.92);
+  line-height: 1.5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  text-align: center;
+}
+
+.why-item-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 0.8rem;
+  font-weight: bold;
+}
+
+@media (max-width: 768px) {
+  .why-section {
+    min-height: 70vh;
+    padding: 3rem 1.5rem;
+  }
+  .why-inner {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+  .why-col-image {
+    order: -1;
+  }
+  .why-square {
+    max-width: min(340px, 90vw);
+    padding: 1.5rem;
+  }
+  .why-title {
+    font-size: 1.5rem;
+  }
+  .why-item {
+    font-size: 0.95rem;
+  }
+}
+
+/* Cars section */
+.cars-section {
+  width: 100%;
+  padding: 4rem 2rem;
+  box-sizing: border-box;
+  background: #0d1724;
+  background: radial-gradient(
+    circle,
+    rgba(13, 23, 36, 1) 0%,
+    rgba(25, 46, 69, 1) 100%
+  );
+  text-align: right;
+  direction: rtl;
+}
+
+.cars-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  align-items: center;
+}
+
+.cars-col-image {
+  min-width: 0;
+  display: flex;
+  align-items: center;
+}
+
+.cars-image {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 8px;
+  object-fit: contain;
+}
+
+.cars-col-text {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.cars-title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #ffffff;
+  margin: 0 0 1rem 0;
+  line-height: 1.2;
+}
+
+.cars-subtitle {
+  font-size: 1.2rem;
+  color: #d1d5db;
+  margin: 0 0 1.5rem 0;
+  line-height: 1.6;
+}
+
+.cars-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.cars-list-card {
+  font-size: 1.1rem;
+  color: #d1d5db;
+  line-height: 1.6;
+  padding: 1rem 1.25rem;
+  background: rgba(0, 0, 0, 0.25);
+  backdrop-filter: blur(2px);
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  min-height: 52px;
+  box-sizing: border-box;
+}
+
+@media (max-width: 768px) {
+  .cars-section {
+    padding: 3rem 1.5rem;
+  }
+  .cars-inner {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+  .cars-col-image {
+    order: -1;
+  }
+  .cars-title {
+    font-size: 2rem;
+  }
+  .cars-subtitle {
+    font-size: 1.1rem;
+  }
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+/* Areas / منـاطق الخدمة */
+.areas-section {
+  width: 100%;
+  padding: 3.5rem 2rem;
+  box-sizing: border-box;
+  background: #0d1724;
+  background: radial-gradient(
+    circle,
+    rgba(13, 23, 36, 1) 0%,
+    rgba(25, 46, 69, 1) 100%
+  );
+  text-align: center;
+  direction: rtl;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.areas-inner {
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.areas-title {
+  font-size: 1.75rem;
+  font-weight: bold;
+  color: #ffffff;
+  margin: 0;
+}
+
+.areas-image-wrap {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.areas-image {
+  width: 100%;
+  max-width: 900px;
+  height: auto;
+  display: block;
+  object-fit: contain;
+  background: transparent;
+  border: none;
+  box-shadow: none;
+}
+
+@media (max-width: 768px) {
+  .areas-section {
+    padding: 2rem 1.25rem;
+  }
+  .areas-title {
+    font-size: 1.5rem;
+  }
+  .areas-image {
+    max-width: 92vw;
+  }
+}
+
+/* Mobile fixes: ensure service cards are visible and stack vertically */
+@media (max-width: 768px) {
+  /* Let the document flow naturally on small screens */
+  body {
+    display: block;
+    min-height: auto;
+  }
+
+  /* Ensure hero container doesn't clip children on mobile */
+  .hero-header,
+  .hero-bg {
+    overflow: visible !important;
+    min-height: auto !important;
+    height: auto !important;
+  }
+
+  /* Allow sections to size based on content, show overflow, and add top padding for fixed navbar */
+  .services-section,
+  .why-section,
+  .cars-section {
+    min-height: auto !important;
+    height: auto !important;
+    overflow: visible !important;
+    position: relative;
+    padding-top: calc(64px + 1rem);
+    padding-bottom: calc(56px + 32px); /* reserve space for WhatsApp FAB */
+  }
+
+  /* Stack service cards vertically, center them, and add spacing */
+  .services-list {
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    padding: 0 1rem;
+  }
+
+  .services-card {
+    flex: 0 0 auto !important;
+    width: clamp(120px, 46vw, 160px) !important;
+    aspect-ratio: 1 / 1 !important;
+    padding: 0.75rem !important;
+    min-height: auto !important;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: static !important;
+    transform: none !important;
+    z-index: 100 !important; /* above background overlays */
+    margin: 0 auto;
+    box-sizing: border-box;
+  }
+
+  /* Make icons and text compact */
+  .services-card .services-card-icon svg,
+  .services-card .services-card-icon img {
+    width: 40px;
+    height: 40px;
+  }
+  .services-card .services-card-text {
+    font-size: 0.95rem;
+  }
+
+  /* Ensure inner grids don't clip */
+  .why-inner,
+  .cars-inner {
+    overflow: visible;
+  }
+
+  /* Ensure vertical scroll if content exceeds viewport */
+  html, body, #root {
+    overflow-x: hidden;
+    overflow-y: auto;
+  }
+}
+
+@media (max-width: 420px) {
+  .services-card {
+    width: clamp(100px, 60vw, 140px) !important;
+  }
+}
+
+/* Extra small screens: slightly smaller top padding for shorter navbars */
+@media (max-width: 600px) {
+  .services-section,
+  .why-section,
+  .cars-section {
+    padding-top: calc(48px + 1rem);
+  }
+}
+
+/* Contact / تواصل معنا */
+.contact-section {
+  width: 100%;
+  padding: 2.25rem 2rem;
+  box-sizing: border-box;
+  background: #0d1724;
+  background: radial-gradient(
+    circle,
+    rgba(13, 23, 36, 1) 0%,
+    rgba(25, 46, 69, 1) 100%
+  );
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  direction: rtl;
+}
+
+.contact-inner {
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.contact-title {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0 0 0.5rem 0;
+  text-align: center;
+}
+
+.contact-intro {
+  color: #e6eef7;
+  font-size: 1.05rem;
+  text-align: center;
+  margin: 0 0 1rem 0;
+  max-width: 920px;
+}
+
+.contact-buttons {
+  display: flex;
+  gap: 1.75rem;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+}
+
+.contact-icon {
+  background: none !important;
+  border: none !important;
+  color: #fff !important;
+  padding: 0.5rem !important;
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 1.5rem;
+  transition: color 0.2s, transform 0.15s ease;
+}
+
+.contact-icon svg {
+  width: 24px;
+  height: 24px;
+  display: block;
+}
+
+.contact-icon:hover {
+  color: #e0e0e0;
+  transform: translateY(-3px);
+}
+
+@media (max-width: 768px) {
+  .contact-buttons {
+    flex-direction: row;
+    gap: 0.75rem;
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+/* Floating WhatsApp FAB */
+.whatsapp-fab {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: #25D366;
+  color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+  z-index: 9999;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, opacity 0.15s ease;
+}
+.whatsapp-fab:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.32);
+}
+.whatsapp-fab svg {
+  width: 28px;
+  height: 28px;
+  display: block;
+}
+
+@media (max-width: 480px) {
+  .whatsapp-fab {
+    right: 16px;
+    bottom: 16px;
+    width: 52px;
+    height: 52px;
+  }
+  .whatsapp-fab svg {
+    width: 24px;
+    height: 24px;
+  }
+}
